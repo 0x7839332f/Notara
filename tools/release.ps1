@@ -50,6 +50,7 @@ if ($DryRun) { return }
 
 # ---- publish
 git push
+if ($LASTEXITCODE -ne 0) { throw 'git push failed. If git asks for a password, run "gh auth setup-git" once and try again.' }
 $ghArgs = @('release', 'create', $tag, $zipPath, "$zipPath.sha256", '--title', "Notara $version")
 if ($Notes) { $ghArgs += @('--notes', $Notes) } else { $ghArgs += '--generate-notes' }
 gh @ghArgs
