@@ -5,14 +5,14 @@
         powershell -ExecutionPolicy Bypass -File .\install.ps1
 
     Straight from GitHub (downloads and verifies the latest release):
-        irm https://raw.githubusercontent.com/0x7839332f/notara/main/install.ps1 | iex
+        irm https://raw.githubusercontent.com/0x7839332f/Notara/main/install.ps1 | iex
 
     Options: -NoStartup (don't start with Windows), -NoLaunch (don't open Notara afterwards)
 #>
 param([switch]$NoStartup, [switch]$NoLaunch)
 
 $ErrorActionPreference = 'Stop'
-$repo   = '0x7839332f/notara'
+$repo   = '0x7839332f/Notara'
 $target = Join-Path $env:LOCALAPPDATA 'Programs\Notara'
 $files  = 'Notara.ps1', 'Notara.vbs', 'install.ps1', 'uninstall.ps1', 'LICENSE', 'locales', 'assets\notara.ico'
 

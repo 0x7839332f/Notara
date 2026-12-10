@@ -1,6 +1,6 @@
 <#
     Notara - a tiny, beautiful quick-notes app for Windows.
-    https://github.com/0x7839332f/notara
+    https://github.com/0x7839332f/Notara
 
     Copyright (c) 2026 0x7839332f. Released under the MIT License (see LICENSE).
 
@@ -14,8 +14,8 @@ param(
     [string]$DataDir = (Join-Path $env:APPDATA 'Notara')
 )
 
-$AppVersion = '1.0.0'
-$Repo       = '0x7839332f/notara'
+$AppVersion = '1.0.1'
+$Repo       = '0x7839332f/Notara'
 
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase, System.Xaml, System.Windows.Forms, System.Drawing
 
@@ -925,7 +925,7 @@ function Receive-Release($rel) {
     if (-not $zip) { return }
     $sha = @($rel.assets) | Where-Object { $_.name -eq "$($zip.name).sha256" } | Select-Object -First 1
     if (-not $sha) { return }
-    if (-not $zip.browser_download_url.StartsWith($releasePrefix) -or -not $sha.browser_download_url.StartsWith($releasePrefix)) { return }
+    if (-not $zip.browser_download_url.StartsWith($releasePrefix, [StringComparison]::OrdinalIgnoreCase) -or -not $sha.browser_download_url.StartsWith($releasePrefix, [StringComparison]::OrdinalIgnoreCase)) { return }
     $script:update = [pscustomobject]@{ Version = $v.ToString(); Name = $zip.name; ZipUrl = $zip.browser_download_url; ShaUrl = $sha.browser_download_url }
     Show-UpdateAvailable
 }

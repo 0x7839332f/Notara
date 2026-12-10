@@ -7,7 +7,7 @@
 **A tiny, beautiful quick-notes app for Windows.**<br>
 Press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> anywhere, jot it down, get back to what you were doing.
 
-[![Latest release](https://img.shields.io/github/v/release/0x7839332f/notara?style=flat-square&color=F6C177&label=release)](https://github.com/0x7839332f/notara/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/0x7839332f/Notara?style=flat-square&color=F6C177&label=release)](https://github.com/0x7839332f/Notara/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8AB4F8?style=flat-square)](LICENSE)
 ![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%7C%2011-C4A7E7?style=flat-square)
 ![English · Türkçe](https://img.shields.io/badge/lang-English%20%C2%B7%20T%C3%BCrk%C3%A7e-9CCFD8?style=flat-square)
@@ -44,7 +44,7 @@ Most note apps want you to open them, find the right place and click around befo
 Open **PowerShell** and paste:
 
 ```powershell
-irm https://raw.githubusercontent.com/0x7839332f/notara/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/0x7839332f/Notara/main/install.ps1 | iex
 ```
 
 The installer downloads the latest release, verifies its SHA-256 checksum and installs Notara to `%LOCALAPPDATA%\Programs\Notara`. It adds Notara to the Start menu and to startup. No administrator rights are needed.
@@ -52,7 +52,7 @@ The installer downloads the latest release, verifies its SHA-256 checksum and in
 <details>
 <summary><b>Prefer to install by hand?</b></summary>
 
-1. Download `notara-x.y.z.zip` from the [latest release](https://github.com/0x7839332f/notara/releases/latest) and extract it.
+1. Download `notara-x.y.z.zip` from the [latest release](https://github.com/0x7839332f/Notara/releases/latest) and extract it.
 2. Right-click `install.ps1` and choose **Run with PowerShell**, or run:
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\install.ps1

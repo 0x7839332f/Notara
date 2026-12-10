@@ -7,7 +7,7 @@
 **Windows için küçük ve şık bir hızlı not uygulaması.**<br>
 Nerede olursan ol <kbd>Ctrl</kbd>+<kbd>Enter</kbd>'a bas, notunu yaz, işine dön.
 
-[![Son sürüm](https://img.shields.io/github/v/release/0x7839332f/notara?style=flat-square&color=F6C177&label=s%C3%BCr%C3%BCm)](https://github.com/0x7839332f/notara/releases/latest)
+[![Son sürüm](https://img.shields.io/github/v/release/0x7839332f/Notara?style=flat-square&color=F6C177&label=s%C3%BCr%C3%BCm)](https://github.com/0x7839332f/Notara/releases/latest)
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-8AB4F8?style=flat-square)](LICENSE)
 ![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%7C%2011-C4A7E7?style=flat-square)
 ![English · Türkçe](https://img.shields.io/badge/dil-English%20%C2%B7%20T%C3%BCrk%C3%A7e-9CCFD8?style=flat-square)
@@ -44,7 +44,7 @@ Nerede olursan ol <kbd>Ctrl</kbd>+<kbd>Enter</kbd>'a bas, notunu yaz, işine dö
 **PowerShell**'i aç ve şunu yapıştır:
 
 ```powershell
-irm https://raw.githubusercontent.com/0x7839332f/notara/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/0x7839332f/Notara/main/install.ps1 | iex
 ```
 
 Kurulum betiği son sürümü indirir, SHA-256 doğrulamasını yapar ve Notara'yı `%LOCALAPPDATA%\Programs\Notara` klasörüne kurar. Başlat menüsüne ve başlangıca ekler. Yönetici izni gerekmez.
@@ -52,7 +52,7 @@ Kurulum betiği son sürümü indirir, SHA-256 doğrulamasını yapar ve Notara'
 <details>
 <summary><b>Elle kurmak mı istiyorsun?</b></summary>
 
-1. [Son sürümden](https://github.com/0x7839332f/notara/releases/latest) `notara-x.y.z.zip` dosyasını indir ve klasöre çıkar.
+1. [Son sürümden](https://github.com/0x7839332f/Notara/releases/latest) `notara-x.y.z.zip` dosyasını indir ve klasöre çıkar.
 2. `install.ps1` dosyasına sağ tıklayıp **PowerShell ile çalıştır**'ı seç ya da şunu çalıştır:
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\install.ps1
